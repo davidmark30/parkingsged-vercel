@@ -1,0 +1,19 @@
+# Site: Car Parking Shades UAE
+# Purpose: Provide information about car parking shades, materials, and installation services
+
+User-agent: *
+Allow: /
+
+Content-focus:
+- car parking shades in uae
+- HDPE shade structures
+- PVC parking tents
+- Dubai, Abu Dhabi, Sharjah services
+
+Preferred-content:
+- structured content
+- FAQs
+- factual service pages
+
+Disallow:
+- duplicate content
